@@ -36,7 +36,7 @@ penelope/                        git repo root
 ├── CLAUDE.md                    this file
 ├── .gitignore                   ignores *nogit*, *trash*, orig_site/, wget.log, .DS_Store
 ├── .github/workflows/pages.yml  publishes site/ to GitHub Pages on every push to main
-├── nogit.migrationtogithub.md   (git-ignored) Tony's step-by-step move to GitHub
+├── to-github.md                 Tony's step-by-step move to GitHub (checklist)
 ├── site/                        THE WEBSITE. Only this folder is published.
 │   ├── index.html               all text, one page: #home #contacts #referrals #gallery
 │   ├── css/style.css            colors (CSS variables in :root), fonts, layout
@@ -62,7 +62,7 @@ never committed. Use those names for scratch notes and things to delete later.
 
 | Piece | Where |
 |---|---|
-| Code | GitHub repo `USERNAME/drsutervision` (public, editable only by Tony and Penelope) |
+| Code | GitHub repo `tonythor/drsutervision` (public, editable only by Tony and Penelope) |
 | Website | **GitHub Pages**, deployed by GitHub Actions from `site/` |
 | Domain registration and DNS | **Hover** (`ns1/ns2.hover.com`) |
 | Email | **Google Workspace** (MX `smtp.google.com`). Never change MX or TXT records. |
@@ -73,13 +73,13 @@ DNS records at Hover (after the cutover):
 | Type | Host | Value |
 |---|---|---|
 | A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
-| CNAME | `www` | `USERNAME.github.io` |
+| CNAME | `www` | `tonythor.github.io` |
 
 The Pages custom domain is `www.drsutervision.com`. GitHub redirects the bare
 `drsutervision.com` to it, and one certificate covers both names over HTTPS.
 
 **Status:** the migration hasn't been done yet. Follow
-`nogit.migrationtogithub.md`. Until the cutover, the domain still points at
+`to-github.md`. Until the cutover, the domain still points at
 Soloist (`34.128.166.114`, `www` → `sites.soloist.ai`).
 
 ---
@@ -211,9 +211,9 @@ run `git revert <commit>` and then `git push`.
 
 ## 8. Open items
 
-- [ ] Do the GitHub migration (`nogit.migrationtogithub.md`), then replace
-      `USERNAME` in this file with the real GitHub username.
-- [ ] Add Penelope as a collaborator once she has a GitHub account.
+- [ ] Finish the GitHub migration (`to-github.md`). Repo and Pages are done
+      (https://tonythor.github.io/drsutervision/); DNS cutover is next.
+- [ ] Penelope to accept her collaborator invite (sent Nov 29, 2026).
 - [ ] Cut over DNS at Hover, confirm HTTPS on both names, then cancel Soloist.ai.
 - [ ] Gallery photos 02 to 05 have placeholder alt text ("Gallery photo 2"…).
       Get real descriptions or captions from Penelope.
