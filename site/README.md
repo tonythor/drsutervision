@@ -37,5 +37,3 @@ Edit `index.html` directly. Each part is marked with a comment like
 
 Pushing to `main` on GitHub publishes this folder to www.drsutervision.com
 (see `../CLAUDE.md`). `README.md`, `IMAGES.md`, and `tools/` are not published.
-
-The untouched mirror of the old site is in `../orig_site/` for reference.
