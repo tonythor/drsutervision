@@ -34,7 +34,7 @@ Penelope's email will break.
   ```bash
   cd ~/Documents/src/penelope
   git init -b main
-  git status            # should NOT list orig_site/, wget.log, or nogit/trash files
+  git status            # should NOT list nogit/trash files
   git add .
   git commit -m "Static rebuild of drsutervision.com"
   ```

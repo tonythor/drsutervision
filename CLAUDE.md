@@ -22,8 +22,7 @@ optometrist (vision therapy, brain-injury vision rehab). She **retired June 30,
 - **Priorities:** free or nearly free, almost no maintenance, never breaks.
 
 **History:** The original site was built on the Soloist.ai site builder. It was
-mirrored with `wget` into `orig_site/` (Nov 27, 2026) and rebuilt by hand in
-`site/` as plain HTML/CSS/JS. The design (colors, Marcellus + Libre Franklin
+rebuilt by hand in `site/` as plain HTML/CSS/JS (Nov 27, 2026). The design (colors, Marcellus + Libre Franklin
 fonts, section order, wording) intentionally matches the original. **Don't
 redesign it unless asked.**
 
@@ -33,8 +32,10 @@ redesign it unless asked.**
 
 ```
 penelope/                        git repo root
+├── README.md                    human guide: hosting, editing, images, deploying (no personal names)
+├── MAINTAINERS.md               who runs the site, account names, handover pointers
 ├── CLAUDE.md                    this file
-├── .gitignore                   ignores *nogit*, *trash*, orig_site/, wget.log, .DS_Store
+├── .gitignore                   ignores *nogit*, *trash*, .DS_Store
 ├── .github/workflows/pages.yml  publishes site/ to GitHub Pages on every push to main
 ├── to-github.md                 Tony's step-by-step move to GitHub (checklist)
 ├── site/                        THE WEBSITE. Only this folder is published.
@@ -49,8 +50,6 @@ penelope/                        git repo root
 │   ├── README.md                short human guide       (not published)
 │   ├── IMAGES.md                GENERATED image list    (not published)
 │   └── tools/list_images.py     regenerates IMAGES.md   (not published)
-├── orig_site/                   (git-ignored) READ-ONLY mirror of the old site, ~62 MB
-└── wget.log                     (git-ignored) log of the mirror
 ```
 
 Any file or folder with `nogit` or `trash` in its name stays local and is
@@ -203,8 +202,6 @@ run `git revert <commit>` and then `git push`.
   live site.
 - Don't change DNS at Hover, GitHub repo settings, or collaborators unless
   Tony asks. Never touch the MX or TXT records.
-- Never edit or commit `orig_site/`. Use it only to check original wording,
-  colors, or images.
 - Update this file and `site/README.md` when structure or process changes.
 
 ---

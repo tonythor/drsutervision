@@ -2,9 +2,5 @@
 *nogit*
 *trash*
 
-# Reference mirror of the old Soloist site (62 MB) and its log
-orig_site/
-wget.log
-
 # Mac junk
 .DS_Store
